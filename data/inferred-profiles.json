@@ -1,0 +1,339 @@
+[
+  {
+    "agent_id": "DV-1047",
+    "inferences": [
+      {
+        "dimension": "Employment patterns",
+        "claim": "Likely works at or near the Delta Centre",
+        "evidence": "Five eight-hour weekday clusters at Delta",
+        "confidence": "High",
+        "alternative": "Could be a contractor, student or frequent visitor"
+      },
+      {
+        "dimension": "Shopping preferences",
+        "claim": "May use both suburban and central shops",
+        "evidence": "Thirty-minute stops at Lõunakeskus, Market Hall and Kvartal",
+        "confidence": "Medium",
+        "alternative": "Visits do not reveal purchases or stable preferences"
+      },
+      {
+        "dimension": "Possible healthcare-related visits",
+        "claim": "May have a personal healthcare need",
+        "evidence": "One two-hour Thursday visit to Maarjamõisa hospital",
+        "confidence": "Medium",
+        "alternative": "Could be visiting a patient, employee or on-site service"
+      },
+      {
+        "dimension": "Leisure and dining",
+        "claim": "Likely walks and eats out several evenings per week",
+        "evidence": "Repeated park, café and restaurant visits lasting 50–90 minutes",
+        "confidence": "Medium",
+        "alternative": "Some stops could be meetings or time spent nearby"
+      },
+      {
+        "dimension": "Possible defence-related activity",
+        "claim": "May have a defence-related connection",
+        "evidence": "Saturday stop at the 2nd Infantry Brigade headquarters",
+        "confidence": "Low",
+        "alternative": "Could be a visitor, delivery or public event attendee"
+      }
+    ]
+  },
+  {
+    "agent_id": "DV-2183",
+    "inferences": [
+      {
+        "dimension": "Family-related activities",
+        "claim": "Likely responsible for a kindergarten-aged child",
+        "evidence": "Repeated morning and afternoon kindergarten stops",
+        "confidence": "High",
+        "alternative": "Could be an employee or car-pool driver"
+      },
+      {
+        "dimension": "Employment patterns",
+        "claim": "Regular central-office schedule",
+        "evidence": "Five long weekday stops at a central workplace",
+        "confidence": "High",
+        "alternative": "The building may contain several organisations"
+      },
+      {
+        "dimension": "Possible healthcare-related visits",
+        "claim": "May have a recurring health concern",
+        "evidence": "Friday evening hospital visit",
+        "confidence": "Low",
+        "alternative": "Could visit staff, a patient or an on-site service"
+      },
+      {
+        "dimension": "Shopping preferences",
+        "claim": "Likely completes routine grocery trips",
+        "evidence": "Four short supermarket stops after pick-up",
+        "confidence": "Medium",
+        "alternative": "Presence does not show what was bought"
+      }
+    ]
+  },
+  {
+    "agent_id": "DV-3309",
+    "inferences": [
+      {
+        "dimension": "Employment patterns",
+        "claim": "Likely works remotely or has flexible hours",
+        "evidence": "Long weekday residence periods and repeated café sessions",
+        "confidence": "High",
+        "alternative": "Could be unemployed, studying or on leave"
+      },
+      {
+        "dimension": "Shopping preferences",
+        "claim": "Shows a preference for independent cafés",
+        "evidence": "Repeated visits to Werner and Aparaat",
+        "confidence": "Medium",
+        "alternative": "Visits may be work meetings rather than consumption"
+      },
+      {
+        "dimension": "Sports and hobbies",
+        "claim": "Likely enjoys cultural activities",
+        "evidence": "Weekend museum and theatre stops",
+        "confidence": "Medium",
+        "alternative": "Could accompany another person"
+      },
+      {
+        "dimension": "Mobility patterns",
+        "claim": "Short urban trips suggest cycling or walking",
+        "evidence": "Compact routes with no station stops",
+        "confidence": "Medium",
+        "alternative": "Location data does not identify transport mode"
+      }
+    ]
+  },
+  {
+    "agent_id": "DV-4472",
+    "inferences": [
+      {
+        "dimension": "Sports and hobbies",
+        "claim": "Likely trains at a sports facility almost daily",
+        "evidence": "Six long, repeated Sports House stops",
+        "confidence": "High",
+        "alternative": "Could work, volunteer or accompany someone there"
+      },
+      {
+        "dimension": "Employment patterns",
+        "claim": "Schedule suggests shift-based work",
+        "evidence": "Very early weekday arrivals and one weekend block",
+        "confidence": "Medium",
+        "alternative": "Could be a highly structured training routine"
+      },
+      {
+        "dimension": "Daily routine",
+        "claim": "Likely rests during afternoons",
+        "evidence": "Long home clusters after early departures",
+        "confidence": "Medium",
+        "alternative": "The phone may simply be left at home"
+      },
+      {
+        "dimension": "Shopping preferences",
+        "claim": "Uses a supermarket after early activity",
+        "evidence": "Three short Rimi stops around 15:00",
+        "confidence": "Low",
+        "alternative": "Stops may reflect bus transfers"
+      }
+    ]
+  },
+  {
+    "agent_id": "DV-5526",
+    "inferences": [
+      {
+        "dimension": "Daily routine",
+        "claim": "Mostly active during daytime with regular public-space visits",
+        "evidence": "Morning market and library clusters",
+        "confidence": "High",
+        "alternative": "Could reflect part-time work"
+      },
+      {
+        "dimension": "Shopping preferences",
+        "claim": "Likely shops frequently at Tasku",
+        "evidence": "Four weekday Tasku stops",
+        "confidence": "Medium",
+        "alternative": "A mall can also be a meeting or transit space"
+      },
+      {
+        "dimension": "Mobility patterns",
+        "claim": "Likely uses buses for central trips",
+        "evidence": "Stops align with Market Hall and bus-station corridor",
+        "confidence": "Medium",
+        "alternative": "Walking and rides are also plausible"
+      },
+      {
+        "dimension": "Sports and hobbies",
+        "claim": "Enjoys reading and walking",
+        "evidence": "Long library visits and weekend park loops",
+        "confidence": "Medium",
+        "alternative": "Locations do not reveal exact activities"
+      }
+    ]
+  },
+  {
+    "agent_id": "DV-6674",
+    "inferences": [
+      {
+        "dimension": "Sports and hobbies",
+        "claim": "Likely a committed multi-sport athlete",
+        "evidence": "Repeated early stadium and evening pool visits",
+        "confidence": "High",
+        "alternative": "Could work at either facility"
+      },
+      {
+        "dimension": "Employment patterns",
+        "claim": "Regular office-based weekday work",
+        "evidence": "Five long office-cluster stops",
+        "confidence": "High",
+        "alternative": "The site may be a shared workspace"
+      },
+      {
+        "dimension": "Daily routine",
+        "claim": "Early riser with structured evenings",
+        "evidence": "Activity begins before 07:00 on weekdays",
+        "confidence": "High",
+        "alternative": "A device schedule may differ from its carrier"
+      },
+      {
+        "dimension": "Mobility patterns",
+        "claim": "Likely cycles between activities",
+        "evidence": "Fast compact cross-city movement and no station dwell",
+        "confidence": "Medium",
+        "alternative": "Mode is inferred, not observed"
+      }
+    ]
+  },
+  {
+    "agent_id": "DV-7741",
+    "inferences": [
+      {
+        "dimension": "Employment patterns",
+        "claim": "Likely employed by or closely tied to the university",
+        "evidence": "Long weekday stops at two university buildings",
+        "confidence": "High",
+        "alternative": "Could be a student, vendor or visitor"
+      },
+      {
+        "dimension": "Daily routine",
+        "claim": "Predictable weekday schedule with cross-campus meetings",
+        "evidence": "Repeated 08:30–17:00 university pattern",
+        "confidence": "High",
+        "alternative": "Calendar-based visits are not directly visible"
+      },
+      {
+        "dimension": "Sports and hobbies",
+        "claim": "May be interested in museums and culture",
+        "evidence": "Weekend National Museum visit",
+        "confidence": "Low",
+        "alternative": "Could be working or volunteering there"
+      },
+      {
+        "dimension": "Shopping preferences",
+        "claim": "Limited retail footprint in the observed week",
+        "evidence": "No repeated shopping-centre dwell",
+        "confidence": "Medium",
+        "alternative": "Cash or trips without the device remain invisible"
+      }
+    ]
+  },
+  {
+    "agent_id": "DV-8815",
+    "inferences": [
+      {
+        "dimension": "Shopping preferences",
+        "claim": "Likely a frequent Lõunakeskus shopper",
+        "evidence": "Six long shopping-centre visits",
+        "confidence": "High",
+        "alternative": "Could be an employee, contractor or nearby worker"
+      },
+      {
+        "dimension": "Employment patterns",
+        "claim": "Long repeated blocks suggest work at Lõunakeskus",
+        "evidence": "Consistent shift-length duration including weekend",
+        "confidence": "Medium",
+        "alternative": "Very frequent leisure visits are less likely but possible"
+      },
+      {
+        "dimension": "Daily routine",
+        "claim": "Likely works late shifts",
+        "evidence": "Returns home after 20:00 on several days",
+        "confidence": "Medium",
+        "alternative": "Could attend evening activities"
+      },
+      {
+        "dimension": "Mobility patterns",
+        "claim": "Likely bus-dependent",
+        "evidence": "Repeated terminal and transfer patterns",
+        "confidence": "Medium",
+        "alternative": "Car travel with pauses can look similar"
+      }
+    ]
+  },
+  {
+    "agent_id": "DV-9938",
+    "inferences": [
+      {
+        "dimension": "Employment patterns",
+        "claim": "Flexible work with multiple meeting locations",
+        "evidence": "Weekday movement among co-working and cafés",
+        "confidence": "High",
+        "alternative": "Could be a consultant, student or job seeker"
+      },
+      {
+        "dimension": "Shopping preferences",
+        "claim": "Likely a frequent Tasku customer",
+        "evidence": "Three 60–80 minute Tasku stops",
+        "confidence": "Medium",
+        "alternative": "The building includes offices and meeting spaces"
+      },
+      {
+        "dimension": "Daily routine",
+        "claim": "Workday starts later and varies by day",
+        "evidence": "First non-home stop ranges from 09:00 to 10:30",
+        "confidence": "Medium",
+        "alternative": "Missing data can shift the apparent start"
+      },
+      {
+        "dimension": "Family-related activities",
+        "claim": "Possible family activity at AHHAA",
+        "evidence": "Saturday science-centre visit",
+        "confidence": "Low",
+        "alternative": "Could visit alone or for business"
+      }
+    ]
+  },
+  {
+    "agent_id": "DV-1059",
+    "inferences": [
+      {
+        "dimension": "Mobility patterns",
+        "claim": "Likely a regional commuter using train and bus",
+        "evidence": "Five repeated station–centre–office sequences",
+        "confidence": "High",
+        "alternative": "Could be a frequent traveller based in Tartu"
+      },
+      {
+        "dimension": "Employment patterns",
+        "claim": "Regular full-time office schedule",
+        "evidence": "Five eight-hour weekday office clusters",
+        "confidence": "High",
+        "alternative": "The device could belong to shared equipment"
+      },
+      {
+        "dimension": "Daily routine",
+        "claim": "Very early weekday departures",
+        "evidence": "Movement begins before 07:30 each weekday",
+        "confidence": "High",
+        "alternative": "Observation gaps may hide earlier activity"
+      },
+      {
+        "dimension": "Shopping preferences",
+        "claim": "Uses central market on weekends",
+        "evidence": "One Saturday Market Hall stop",
+        "confidence": "Low",
+        "alternative": "A single visit does not establish preference"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1015 @@
+[
+  {
+    "agent_id": "DV-1047",
+    "recurring_places": [
+      {
+        "place_id": "ut-delta",
+        "place_name": "University of Tartu Delta Centre",
+        "category": "education",
+        "visits": 5,
+        "total_duration_min": 2400,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "place_id": "toomemagi",
+        "place_name": "Toomemägi Park",
+        "category": "leisure",
+        "visits": 4,
+        "total_duration_min": 300,
+        "days": [
+          0,
+          2,
+          5,
+          6
+        ]
+      },
+      {
+        "place_id": "werner",
+        "place_name": "Werner Café",
+        "category": "food",
+        "visits": 3,
+        "total_duration_min": 170,
+        "days": [
+          2,
+          5,
+          6
+        ]
+      },
+      {
+        "place_id": "aparaat",
+        "place_name": "Aparaat restaurant",
+        "category": "food",
+        "visits": 2,
+        "total_duration_min": 140,
+        "days": [
+          1,
+          4
+        ]
+      },
+      {
+        "place_id": "library",
+        "place_name": "Tartu City Library",
+        "category": "leisure",
+        "visits": 2,
+        "total_duration_min": 140,
+        "days": [
+          5,
+          6
+        ]
+      },
+      {
+        "place_id": "spargel",
+        "place_name": "Spargel café",
+        "category": "food",
+        "visits": 2,
+        "total_duration_min": 120,
+        "days": [
+          0,
+          3
+        ]
+      },
+      {
+        "place_id": "tartu-hospital",
+        "place_name": "Tartu University Hospital (Maarjamõisa)",
+        "category": "healthcare",
+        "visits": 1,
+        "total_duration_min": 120,
+        "days": [
+          3
+        ]
+      },
+      {
+        "place_id": "second-brigade-hq",
+        "place_name": "2nd Infantry Brigade Headquarters",
+        "category": "strategic",
+        "visits": 1,
+        "total_duration_min": 120,
+        "days": [
+          5
+        ]
+      },
+      {
+        "place_id": "anne-canal",
+        "place_name": "Anne Canal recreation area",
+        "category": "leisure",
+        "visits": 1,
+        "total_duration_min": 60,
+        "days": [
+          4
+        ]
+      },
+      {
+        "place_id": "lounakeskus",
+        "place_name": "Lõunakeskus",
+        "category": "shopping",
+        "visits": 1,
+        "total_duration_min": 30,
+        "days": [
+          1
+        ]
+      },
+      {
+        "place_id": "cooperative-market",
+        "place_name": "Tartu Market Hall",
+        "category": "shopping",
+        "visits": 1,
+        "total_duration_min": 30,
+        "days": [
+          2
+        ]
+      },
+      {
+        "place_id": "kvartal",
+        "place_name": "Kvartal",
+        "category": "shopping",
+        "visits": 1,
+        "total_duration_min": 30,
+        "days": [
+          4
+        ]
+      }
+    ],
+    "hourly_activity": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2400,
+      0,
+      120,
+      0,
+      0,
+      140,
+      180,
+      0,
+      120,
+      300,
+      190,
+      80,
+      130,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "agent_id": "DV-2183",
+    "recurring_places": [
+      {
+        "place_id": "office-centre",
+        "place_name": "Synthetic city-centre office",
+        "category": "workplace",
+        "visits": 5,
+        "total_duration_min": 2400,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "place_id": "ahhaa",
+        "place_name": "AHHAA Science Centre",
+        "category": "leisure",
+        "visits": 2,
+        "total_duration_min": 300,
+        "days": [
+          5,
+          6
+        ]
+      },
+      {
+        "place_id": "anne-canal",
+        "place_name": "Anne Canal recreation area",
+        "category": "leisure",
+        "visits": 2,
+        "total_duration_min": 240,
+        "days": [
+          5,
+          6
+        ]
+      },
+      {
+        "place_id": "helika",
+        "place_name": "Tartu Kindergarten Helika",
+        "category": "education",
+        "visits": 10,
+        "total_duration_min": 200,
+        "days": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4
+        ]
+      },
+      {
+        "place_id": "rimi",
+        "place_name": "Rimi supermarket",
+        "category": "shopping",
+        "visits": 5,
+        "total_duration_min": 200,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "place_id": "kvartal",
+        "place_name": "Kvartal",
+        "category": "shopping",
+        "visits": 2,
+        "total_duration_min": 160,
+        "days": [
+          5,
+          6
+        ]
+      },
+      {
+        "place_id": "tartu-hospital",
+        "place_name": "Tartu University Hospital (Maarjamõisa)",
+        "category": "healthcare",
+        "visits": 1,
+        "total_duration_min": 70,
+        "days": [
+          4
+        ]
+      }
+    ],
+    "hourly_activity": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      100,
+      2400,
+      0,
+      300,
+      0,
+      0,
+      160,
+      0,
+      240,
+      0,
+      300,
+      70,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "agent_id": "DV-3309",
+    "recurring_places": [
+      {
+        "place_id": "werner",
+        "place_name": "Werner Café",
+        "category": "food",
+        "visits": 5,
+        "total_duration_min": 950,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "place_id": "home-3",
+        "place_name": "Private residence zone C",
+        "category": "residential",
+        "visits": 5,
+        "total_duration_min": 900,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "place_id": "toomemagi",
+        "place_name": "Toomemägi Park",
+        "category": "leisure",
+        "visits": 5,
+        "total_duration_min": 300,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "place_id": "erm",
+        "place_name": "Estonian National Museum",
+        "category": "leisure",
+        "visits": 2,
+        "total_duration_min": 300,
+        "days": [
+          5,
+          6
+        ]
+      },
+      {
+        "place_id": "vanemuine",
+        "place_name": "Vanemuine Theatre",
+        "category": "leisure",
+        "visits": 2,
+        "total_duration_min": 300,
+        "days": [
+          5,
+          6
+        ]
+      },
+      {
+        "place_id": "aparaat",
+        "place_name": "Aparaat restaurant",
+        "category": "food",
+        "visits": 2,
+        "total_duration_min": 180,
+        "days": [
+          5,
+          6
+        ]
+      }
+    ],
+    "hourly_activity": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      950,
+      180,
+      0,
+      900,
+      300,
+      0,
+      0,
+      300,
+      300,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "agent_id": "DV-4472",
+    "recurring_places": [
+      {
+        "place_id": "sports-house",
+        "place_name": "A. Le Coq Sport Sports House",
+        "category": "sports",
+        "visits": 7,
+        "total_duration_min": 3320,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "place_id": "home-4",
+        "place_name": "Private residence zone D",
+        "category": "residential",
+        "visits": 5,
+        "total_duration_min": 1200,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "place_id": "rimi",
+        "place_name": "Rimi supermarket",
+        "category": "shopping",
+        "visits": 5,
+        "total_duration_min": 150,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "hourly_activity": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2400,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      920,
+      0,
+      150,
+      1200,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "agent_id": "DV-5526",
+    "recurring_places": [
+      {
+        "place_id": "library",
+        "place_name": "Tartu City Library",
+        "category": "leisure",
+        "visits": 5,
+        "total_duration_min": 650,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "place_id": "cooperative-market",
+        "place_name": "Tartu Market Hall",
+        "category": "shopping",
+        "visits": 5,
+        "total_duration_min": 350,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "place_id": "tasku",
+        "place_name": "Tasku Centre",
+        "category": "shopping",
+        "visits": 5,
+        "total_duration_min": 300,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "place_id": "toomemagi",
+        "place_name": "Toomemägi Park",
+        "category": "leisure",
+        "visits": 2,
+        "total_duration_min": 220,
+        "days": [
+          5,
+          6
+        ]
+      },
+      {
+        "place_id": "werner",
+        "place_name": "Werner Café",
+        "category": "food",
+        "visits": 2,
+        "total_duration_min": 200,
+        "days": [
+          5,
+          6
+        ]
+      }
+    ],
+    "hourly_activity": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      570,
+      0,
+      650,
+      200,
+      300,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "agent_id": "DV-6674",
+    "recurring_places": [
+      {
+        "place_id": "office-north",
+        "place_name": "Synthetic office cluster North",
+        "category": "workplace",
+        "visits": 5,
+        "total_duration_min": 2250,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "place_id": "tamme-stadium",
+        "place_name": "Tamme Stadium",
+        "category": "sports",
+        "visits": 7,
+        "total_duration_min": 810,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "place_id": "aura",
+        "place_name": "Aura Waterpark",
+        "category": "sports",
+        "visits": 5,
+        "total_duration_min": 400,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "place_id": "anne-canal",
+        "place_name": "Anne Canal recreation area",
+        "category": "leisure",
+        "visits": 2,
+        "total_duration_min": 280,
+        "days": [
+          5,
+          6
+        ]
+      }
+    ],
+    "hourly_activity": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      450,
+      0,
+      360,
+      2250,
+      0,
+      0,
+      280,
+      0,
+      0,
+      0,
+      0,
+      400,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "agent_id": "DV-7741",
+    "recurring_places": [
+      {
+        "place_id": "ut-delta",
+        "place_name": "University of Tartu Delta Centre",
+        "category": "education",
+        "visits": 5,
+        "total_duration_min": 1250,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "place_id": "ut-main",
+        "place_name": "University of Tartu main building",
+        "category": "education",
+        "visits": 5,
+        "total_duration_min": 1100,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "place_id": "library",
+        "place_name": "Tartu City Library",
+        "category": "leisure",
+        "visits": 5,
+        "total_duration_min": 350,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "place_id": "erm",
+        "place_name": "Estonian National Museum",
+        "category": "leisure",
+        "visits": 2,
+        "total_duration_min": 340,
+        "days": [
+          5,
+          6
+        ]
+      },
+      {
+        "place_id": "spargel",
+        "place_name": "Spargel café",
+        "category": "food",
+        "visits": 2,
+        "total_duration_min": 120,
+        "days": [
+          5,
+          6
+        ]
+      }
+    ],
+    "hourly_activity": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1100,
+      0,
+      0,
+      0,
+      1590,
+      0,
+      0,
+      120,
+      0,
+      350,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "agent_id": "DV-8815",
+    "recurring_places": [
+      {
+        "place_id": "lounakeskus",
+        "place_name": "Lõunakeskus",
+        "category": "shopping",
+        "visits": 7,
+        "total_duration_min": 3350,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "place_id": "aparaat",
+        "place_name": "Aparaat restaurant",
+        "category": "food",
+        "visits": 5,
+        "total_duration_min": 250,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "place_id": "tartu-kaubamaja",
+        "place_name": "Tartu Kaubamaja",
+        "category": "shopping",
+        "visits": 2,
+        "total_duration_min": 80,
+        "days": [
+          5,
+          6
+        ]
+      }
+    ],
+    "hourly_activity": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2550,
+      800,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      330,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "agent_id": "DV-9938",
+    "recurring_places": [
+      {
+        "place_id": "cowork",
+        "place_name": "Synthetic co-working office",
+        "category": "workplace",
+        "visits": 10,
+        "total_duration_min": 1550,
+        "days": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4
+        ]
+      },
+      {
+        "place_id": "tasku",
+        "place_name": "Tasku Centre",
+        "category": "shopping",
+        "visits": 5,
+        "total_duration_min": 400,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "place_id": "werner",
+        "place_name": "Werner Café",
+        "category": "food",
+        "visits": 5,
+        "total_duration_min": 300,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "place_id": "ahhaa",
+        "place_name": "AHHAA Science Centre",
+        "category": "leisure",
+        "visits": 2,
+        "total_duration_min": 220,
+        "days": [
+          5,
+          6
+        ]
+      },
+      {
+        "place_id": "aparaat",
+        "place_name": "Aparaat restaurant",
+        "category": "food",
+        "visits": 2,
+        "total_duration_min": 160,
+        "days": [
+          5,
+          6
+        ]
+      }
+    ],
+    "hourly_activity": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1000,
+      0,
+      160,
+      0,
+      520,
+      0,
+      400,
+      550,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "agent_id": "DV-1059",
+    "recurring_places": [
+      {
+        "place_id": "office-north",
+        "place_name": "Synthetic office cluster North",
+        "category": "workplace",
+        "visits": 5,
+        "total_duration_min": 2450,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "place_id": "raudtee",
+        "place_name": "Tartu railway station",
+        "category": "transport",
+        "visits": 10,
+        "total_duration_min": 275,
+        "days": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4
+        ]
+      },
+      {
+        "place_id": "toomemagi",
+        "place_name": "Toomemägi Park",
+        "category": "leisure",
+        "visits": 2,
+        "total_duration_min": 160,
+        "days": [
+          5,
+          6
+        ]
+      },
+      {
+        "place_id": "cooperative-market",
+        "place_name": "Tartu Market Hall",
+        "category": "shopping",
+        "visits": 2,
+        "total_duration_min": 120,
+        "days": [
+          5,
+          6
+        ]
+      },
+      {
+        "place_id": "kesklinn-stop",
+        "place_name": "Kesklinn bus stops",
+        "category": "transport",
+        "visits": 5,
+        "total_duration_min": 75,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "hourly_activity": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      200,
+      2450,
+      0,
+      0,
+      0,
+      120,
+      160,
+      0,
+      0,
+      0,
+      150,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

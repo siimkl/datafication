@@ -1,0 +1,62 @@
+[
+  {
+    "id": "DV-1047",
+    "color": "#0f7b8f",
+    "transport_hint": "bicycle + bus",
+    "public_summary": "Vahi Street home, Delta work, evening walks, dining and varied errands."
+  },
+  {
+    "id": "DV-2183",
+    "color": "#df6c35",
+    "transport_hint": "car + walking",
+    "public_summary": "Structured drop-off, office, shopping and family schedule."
+  },
+  {
+    "id": "DV-3309",
+    "color": "#7154a8",
+    "transport_hint": "bicycle + walking",
+    "public_summary": "Home-based work punctuated by cafés and evening cultural activity."
+  },
+  {
+    "id": "DV-4472",
+    "color": "#26845d",
+    "transport_hint": "bus",
+    "public_summary": "Alternating early and late shifts with irregular sleep periods."
+  },
+  {
+    "id": "DV-5526",
+    "color": "#cb3e63",
+    "transport_hint": "walking + bus",
+    "public_summary": "Daytime errands, library use and social visits on a slow schedule."
+  },
+  {
+    "id": "DV-6674",
+    "color": "#c18a19",
+    "transport_hint": "bicycle + running",
+    "public_summary": "Early training, office hours and longer weekend routes."
+  },
+  {
+    "id": "DV-7741",
+    "color": "#3175c2",
+    "transport_hint": "walking + bus",
+    "public_summary": "Regular university hours, meetings across campus and evening events."
+  },
+  {
+    "id": "DV-8815",
+    "color": "#8a5a3b",
+    "transport_hint": "bus",
+    "public_summary": "Retail shifts, short meal breaks and late return journeys."
+  },
+  {
+    "id": "DV-9938",
+    "color": "#a23f8f",
+    "transport_hint": "car + walking",
+    "public_summary": "Variable meetings, co-working, cafés and business errands."
+  },
+  {
+    "id": "DV-1059",
+    "color": "#51606e",
+    "transport_hint": "train + bus",
+    "public_summary": "Long morning and evening commute with highly regular office hours."
+  }
+]

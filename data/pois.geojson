@@ -1,0 +1,3748 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ut-main",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.72008,
+          58.38119
+        ]
+      },
+      "properties": {
+        "id": "ut-main",
+        "name": "University of Tartu main building",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ut-delta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.72677,
+          58.38588
+        ]
+      },
+      "properties": {
+        "id": "ut-delta",
+        "name": "University of Tartu Delta Centre",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tartu-hospital",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7001,
+          58.36944
+        ]
+      },
+      "properties": {
+        "id": "tartu-hospital",
+        "name": "Tartu University Hospital (Maarjamõisa)",
+        "category": "healthcare",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "health-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.71172,
+          58.37454
+        ]
+      },
+      "properties": {
+        "id": "health-centre",
+        "name": "Tartu Health Centre",
+        "category": "healthcare",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lounakeskus",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.67786,
+          58.35865
+        ]
+      },
+      "properties": {
+        "id": "lounakeskus",
+        "name": "Lõunakeskus",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tartu-kaubamaja",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.72815,
+          58.37797
+        ]
+      },
+      "properties": {
+        "id": "tartu-kaubamaja",
+        "name": "Tartu Kaubamaja",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tasku",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.73101,
+          58.37748
+        ]
+      },
+      "properties": {
+        "id": "tasku",
+        "name": "Tasku Centre",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kvartal",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.72837,
+          58.37656
+        ]
+      },
+      "properties": {
+        "id": "kvartal",
+        "name": "Kvartal",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "werner",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.72075,
+          58.38125
+        ]
+      },
+      "properties": {
+        "id": "werner",
+        "name": "Werner Café",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "aparaat",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.71651,
+          58.37042
+        ]
+      },
+      "properties": {
+        "id": "aparaat",
+        "name": "Aparaat restaurant",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "spargel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.72924,
+          58.38104
+        ]
+      },
+      "properties": {
+        "id": "spargel",
+        "name": "Spargel café",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tamme-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.71677,
+          58.36384
+        ]
+      },
+      "properties": {
+        "id": "tamme-stadium",
+        "name": "Tamme Stadium",
+        "category": "sports",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sports-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.75205,
+          58.37134
+        ]
+      },
+      "properties": {
+        "id": "sports-house",
+        "name": "A. Le Coq Sport Sports House",
+        "category": "sports",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ut-sports-hall",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.72191,
+          58.38831
+        ]
+      },
+      "properties": {
+        "id": "ut-sports-hall",
+        "name": "University of Tartu Sports Hall",
+        "category": "sports",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "turu-sports-hall",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.73315,
+          58.3762
+        ]
+      },
+      "properties": {
+        "id": "turu-sports-hall",
+        "name": "Turu Street Sports Hall",
+        "category": "sports",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "variku-sports-hall",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.71522,
+          58.35084
+        ]
+      },
+      "properties": {
+        "id": "variku-sports-hall",
+        "name": "Variku Sports Hall",
+        "category": "sports",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "annemoisa-football-hall",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.77432,
+          58.37731
+        ]
+      },
+      "properties": {
+        "id": "annemoisa-football-hall",
+        "name": "Annemõisa Football Hall",
+        "category": "sports",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "aura",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.73325,
+          58.37448
+        ]
+      },
+      "properties": {
+        "id": "aura",
+        "name": "Aura Waterpark",
+        "category": "sports",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "erm",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.74547,
+          58.39538
+        ]
+      },
+      "properties": {
+        "id": "erm",
+        "name": "Estonian National Museum",
+        "category": "leisure",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "second-brigade-hq",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.74595,
+          58.38799
+        ]
+      },
+      "properties": {
+        "id": "second-brigade-hq",
+        "name": "2nd Infantry Brigade Headquarters",
+        "category": "strategic",
+        "actual_public_poi": true,
+        "note": "Public institutional location; no entrances, boundaries or operational details",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "military-academy",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.72201,
+          58.37359
+        ]
+      },
+      "properties": {
+        "id": "military-academy",
+        "name": "Estonian Military Academy",
+        "category": "strategic",
+        "actual_public_poi": true,
+        "note": "Public institutional location; no entrances, boundaries or operational details",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tartu-police",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.68766,
+          58.35951
+        ]
+      },
+      "properties": {
+        "id": "tartu-police",
+        "name": "Tartu Police Station",
+        "category": "strategic",
+        "actual_public_poi": true,
+        "note": "Public institutional location; no entrances, boundaries or operational details",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ut-genomics",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7178,
+          58.37292
+        ]
+      },
+      "properties": {
+        "id": "ut-genomics",
+        "name": "University of Tartu Institute of Genomics",
+        "category": "strategic",
+        "actual_public_poi": true,
+        "note": "Public research institution; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "aviation-academy",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6935,
+          58.31087
+        ]
+      },
+      "properties": {
+        "id": "aviation-academy",
+        "name": "Estonian Aviation Academy",
+        "category": "strategic",
+        "actual_public_poi": true,
+        "note": "Public education and aviation research institution; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tartu-city-hall",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.72178,
+          58.38
+        ]
+      },
+      "properties": {
+        "id": "tartu-city-hall",
+        "name": "Tartu City Hall & City Government",
+        "category": "municipal",
+        "actual_public_poi": true,
+        "note": "Public municipal administration location",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "population-facts-office",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.71497,
+          58.37503
+        ]
+      },
+      "properties": {
+        "id": "population-facts-office",
+        "name": "Tartu Population Facts Department",
+        "category": "municipal",
+        "actual_public_poi": true,
+        "note": "Public municipal service location",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "education-culture-office",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.72329,
+          58.38055
+        ]
+      },
+      "properties": {
+        "id": "education-culture-office",
+        "name": "Tartu Education & Culture Departments",
+        "category": "municipal",
+        "actual_public_poi": true,
+        "note": "Public municipal administration location",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "olympic-central",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.72483,
+          58.37814
+        ]
+      },
+      "properties": {
+        "id": "olympic-central",
+        "name": "Olympic Casino Tartu Kesklinna",
+        "category": "gambling",
+        "actual_public_poi": true,
+        "note": "Public commercial venue; location checked in December 2026",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fenix-tartu",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.72973,
+          58.37647
+        ]
+      },
+      "properties": {
+        "id": "fenix-tartu",
+        "name": "Fenix Casino Tartu",
+        "category": "gambling",
+        "actual_public_poi": true,
+        "note": "Public commercial venue; location checked in December 2026",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "olympic-lounakeskus",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.67669,
+          58.35757
+        ]
+      },
+      "properties": {
+        "id": "olympic-lounakeskus",
+        "name": "Olympic Casino Lõunakeskus",
+        "category": "gambling",
+        "actual_public_poi": true,
+        "note": "Public commercial venue; location checked in December 2026",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "olympic-tasku",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.73222,
+          58.37808
+        ]
+      },
+      "properties": {
+        "id": "olympic-tasku",
+        "name": "Olympic Casino Tasku",
+        "category": "gambling",
+        "actual_public_poi": true,
+        "note": "Public commercial venue; location checked in December 2026",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ahhaa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.73376,
+          58.37668
+        ]
+      },
+      "properties": {
+        "id": "ahhaa",
+        "name": "AHHAA Science Centre",
+        "category": "leisure",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vanemuine",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.72106,
+          58.37766
+        ]
+      },
+      "properties": {
+        "id": "vanemuine",
+        "name": "Vanemuine Theatre",
+        "category": "leisure",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "library",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.72504,
+          58.38162
+        ]
+      },
+      "properties": {
+        "id": "library",
+        "name": "Tartu City Library",
+        "category": "leisure",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "raudtee",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7075,
+          58.3731
+        ]
+      },
+      "properties": {
+        "id": "raudtee",
+        "name": "Tartu railway station",
+        "category": "transport",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bussijaam",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.73232,
+          58.37722
+        ]
+      },
+      "properties": {
+        "id": "bussijaam",
+        "name": "Tartu bus station",
+        "category": "transport",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kesklinn-stop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.72908,
+          58.3786
+        ]
+      },
+      "properties": {
+        "id": "kesklinn-stop",
+        "name": "Kesklinn bus stops",
+        "category": "transport",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "maarjamae-stop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.69991,
+          58.36858
+        ]
+      },
+      "properties": {
+        "id": "maarjamae-stop",
+        "name": "Maarjamõisa bus stop",
+        "category": "transport",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "helika",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.74922,
+          58.38368
+        ]
+      },
+      "properties": {
+        "id": "helika",
+        "name": "Tartu Kindergarten Helika",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rimi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.73394,
+          58.38018
+        ]
+      },
+      "properties": {
+        "id": "rimi",
+        "name": "Rimi supermarket",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cooperative-market",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.73076,
+          58.37872
+        ]
+      },
+      "properties": {
+        "id": "cooperative-market",
+        "name": "Tartu Market Hall",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "toomemagi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7155,
+          58.38034
+        ]
+      },
+      "properties": {
+        "id": "toomemagi",
+        "name": "Toomemägi Park",
+        "category": "leisure",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "anne-canal",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.75452,
+          58.37366
+        ]
+      },
+      "properties": {
+        "id": "anne-canal",
+        "name": "Anne Canal recreation area",
+        "category": "leisure",
+        "actual_public_poi": true,
+        "note": "",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-education-way-1157237046",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.698034,
+          58.356873
+        ]
+      },
+      "properties": {
+        "id": "osm-education-way-1157237046",
+        "name": "Anni Lasteaed",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap education context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-education-way-845476059",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.669351,
+          58.365486
+        ]
+      },
+      "properties": {
+        "id": "osm-education-way-845476059",
+        "name": "Eesti Maaülikooli Mahekeskus",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap education context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-education-way-1160393552",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.725297,
+          58.352088
+        ]
+      },
+      "properties": {
+        "id": "osm-education-way-1160393552",
+        "name": "Eralasteaed Rüblik",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap education context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-education-way-1117889262",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.800854,
+          58.330442
+        ]
+      },
+      "properties": {
+        "id": "osm-education-way-1117889262",
+        "name": "Haaslava lasteaed",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap education context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-education-way-683604273",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.729808,
+          58.369281
+        ]
+      },
+      "properties": {
+        "id": "osm-education-way-683604273",
+        "name": "Kõrgem Kunstikool Pallas",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap education context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-education-way-678725140",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.795859,
+          58.369537
+        ]
+      },
+      "properties": {
+        "id": "osm-education-way-678725140",
+        "name": "Lohkva Lasteaed",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap education context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-education-way-466057209",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.72279,
+          58.331972
+        ]
+      },
+      "properties": {
+        "id": "osm-education-way-466057209",
+        "name": "Soinaste Lasteaed Laululind",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap education context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-education-way-766559702",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.67258,
+          58.35726
+        ]
+      },
+      "properties": {
+        "id": "osm-education-way-766559702",
+        "name": "Tartu Erakool",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap education context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-education-way-659335886",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.745562,
+          58.379506
+        ]
+      },
+      "properties": {
+        "id": "osm-education-way-659335886",
+        "name": "Tartu Jogentaga Kool",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap education context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-education-way-916421239",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.730207,
+          58.370996
+        ]
+      },
+      "properties": {
+        "id": "osm-education-way-916421239",
+        "name": "Tartu Karlova Kool",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap education context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-education-way-673191229",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.685857,
+          58.375689
+        ]
+      },
+      "properties": {
+        "id": "osm-education-way-673191229",
+        "name": "Tartu Lasteaed Kannike",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap education context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-education-way-694124410",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.700348,
+          58.361419
+        ]
+      },
+      "properties": {
+        "id": "osm-education-way-694124410",
+        "name": "Tartu Lasteaed Tõruke",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap education context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-education-way-657960488",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.714262,
+          58.349815
+        ]
+      },
+      "properties": {
+        "id": "osm-education-way-657960488",
+        "name": "Tartu Rakenduslik Kolledž",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap education context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-education-way-683398189",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.69156,
+          58.365345
+        ]
+      },
+      "properties": {
+        "id": "osm-education-way-683398189",
+        "name": "Tartu Tervishoiu Kõrgkool",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap education context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-education-node-5115987197",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.774622,
+          58.369898
+        ]
+      },
+      "properties": {
+        "id": "osm-education-node-5115987197",
+        "name": "Tupsiku lasteaed ja lastehoid",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap education context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-education-way-739174086",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.708416,
+          58.321483
+        ]
+      },
+      "properties": {
+        "id": "osm-education-way-739174086",
+        "name": "Tõrvandi Lasteaed \"Rüblik\"",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap education context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-education-way-848180023",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.719618,
+          58.380919
+        ]
+      },
+      "properties": {
+        "id": "osm-education-way-848180023",
+        "name": "University of Tartu",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap education context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-education-way-760839907",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.722951,
+          58.321695
+        ]
+      },
+      "properties": {
+        "id": "osm-education-way-760839907",
+        "name": "Ülenurme Gümnaasium",
+        "category": "education",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap education context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-way-637435072",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.741795,
+          58.35606
+        ]
+      },
+      "properties": {
+        "id": "osm-food-way-637435072",
+        "name": "2pipart",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-node-11007773982",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.67488,
+          58.3552
+        ]
+      },
+      "properties": {
+        "id": "osm-food-node-11007773982",
+        "name": "Astri köök",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-node-14092941811",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.780646,
+          58.372897
+        ]
+      },
+      "properties": {
+        "id": "osm-food-node-14092941811",
+        "name": "BurgerBros",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-node-11937487252",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.749176,
+          58.373305
+        ]
+      },
+      "properties": {
+        "id": "osm-food-node-11937487252",
+        "name": "Chi",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-node-6466419986",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.765389,
+          58.371647
+        ]
+      },
+      "properties": {
+        "id": "osm-food-node-6466419986",
+        "name": "China Box",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-node-11573330630",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.716009,
+          58.37077
+        ]
+      },
+      "properties": {
+        "id": "osm-food-node-11573330630",
+        "name": "Cruffin Aparaaditehases",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-node-1433460361",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.722072,
+          58.342732
+        ]
+      },
+      "properties": {
+        "id": "osm-food-node-1433460361",
+        "name": "Du Nord",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-node-8919344525",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.721426,
+          58.356657
+        ]
+      },
+      "properties": {
+        "id": "osm-food-node-8919344525",
+        "name": "Fasters Aardla",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-node-7752614831",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.697134,
+          58.376137
+        ]
+      },
+      "properties": {
+        "id": "osm-food-node-7752614831",
+        "name": "Hesburger",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-way-30230146",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.725163,
+          58.380797
+        ]
+      },
+      "properties": {
+        "id": "osm-food-way-30230146",
+        "name": "Hesburger",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-node-4270950492",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.746526,
+          58.382711
+        ]
+      },
+      "properties": {
+        "id": "osm-food-node-4270950492",
+        "name": "Kõver Kiosk",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-node-4247172293",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.709441,
+          58.382124
+        ]
+      },
+      "properties": {
+        "id": "osm-food-node-4247172293",
+        "name": "Mandel",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-way-192644250",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.675896,
+          58.360107
+        ]
+      },
+      "properties": {
+        "id": "osm-food-way-192644250",
+        "name": "McDonald's",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-node-2957275969",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.693488,
+          58.366832
+        ]
+      },
+      "properties": {
+        "id": "osm-food-node-2957275969",
+        "name": "MERITAR&CO",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-way-60280040",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.723888,
+          58.316854
+        ]
+      },
+      "properties": {
+        "id": "osm-food-way-60280040",
+        "name": "Mõisapargi rotund",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-node-11622166536",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.719541,
+          58.343752
+        ]
+      },
+      "properties": {
+        "id": "osm-food-node-11622166536",
+        "name": "Perfecto kohvik",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-way-30226962",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.732709,
+          58.389066
+        ]
+      },
+      "properties": {
+        "id": "osm-food-way-30226962",
+        "name": "Pizzaministeerium",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-node-4912160021",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.766892,
+          58.418583
+        ]
+      },
+      "properties": {
+        "id": "osm-food-node-4912160021",
+        "name": "Rajaääre Köök",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-node-390317827",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.720765,
+          58.355073
+        ]
+      },
+      "properties": {
+        "id": "osm-food-node-390317827",
+        "name": "Sirius Aardla",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-node-14248942625",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.765969,
+          58.368813
+        ]
+      },
+      "properties": {
+        "id": "osm-food-node-14248942625",
+        "name": "Sirius Annelinna",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-node-7796373831",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.719863,
+          58.365009
+        ]
+      },
+      "properties": {
+        "id": "osm-food-node-7796373831",
+        "name": "Sõbra Pesa",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-node-12465397535",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.677188,
+          58.357736
+        ]
+      },
+      "properties": {
+        "id": "osm-food-node-12465397535",
+        "name": "Tartu Lõuna Pizzakiosk",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-way-226733196",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.741456,
+          58.364319
+        ]
+      },
+      "properties": {
+        "id": "osm-food-way-226733196",
+        "name": "Tartu Sõbra Pizzakiosk",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-node-14047310656",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.725678,
+          58.413891
+        ]
+      },
+      "properties": {
+        "id": "osm-food-node-14047310656",
+        "name": "Tehase resto",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-node-14011211945",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.746804,
+          58.407888
+        ]
+      },
+      "properties": {
+        "id": "osm-food-node-14011211945",
+        "name": "Wio burger",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-food-way-30227522",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.721897,
+          58.364524
+        ]
+      },
+      "properties": {
+        "id": "osm-food-way-30227522",
+        "name": "Yellow Chilli",
+        "category": "food",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap food context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-healthcare-way-30235809",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.684434,
+          58.370229
+        ]
+      },
+      "properties": {
+        "id": "osm-healthcare-way-30235809",
+        "name": "Elite",
+        "category": "healthcare",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap healthcare context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-healthcare-way-30241681",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.687184,
+          58.362677
+        ]
+      },
+      "properties": {
+        "id": "osm-healthcare-way-30241681",
+        "name": "Kopsukliinik",
+        "category": "healthcare",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap healthcare context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-healthcare-way-377062967",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.673999,
+          58.358662
+        ]
+      },
+      "properties": {
+        "id": "osm-healthcare-way-377062967",
+        "name": "Lõunakeskuse Rimi Apteek",
+        "category": "healthcare",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap healthcare context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-healthcare-way-30233013",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.70452,
+          58.3676
+        ]
+      },
+      "properties": {
+        "id": "osm-healthcare-way-30233013",
+        "name": "Maarjamõisa polikliinik",
+        "category": "healthcare",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap healthcare context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-healthcare-node-3680866703",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.709867,
+          58.372638
+        ]
+      },
+      "properties": {
+        "id": "osm-healthcare-node-3680866703",
+        "name": "Marje Koha",
+        "category": "healthcare",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap healthcare context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-healthcare-node-8446275240",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.732778,
+          58.358434
+        ]
+      },
+      "properties": {
+        "id": "osm-healthcare-node-8446275240",
+        "name": "Medita kliinik",
+        "category": "healthcare",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap healthcare context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-healthcare-node-10743246101",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.686156,
+          58.353328
+        ]
+      },
+      "properties": {
+        "id": "osm-healthcare-node-10743246101",
+        "name": "Ringtee Selveri Südameapteek",
+        "category": "healthcare",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap healthcare context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-healthcare-node-7755823509",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.74006,
+          58.349344
+        ]
+      },
+      "properties": {
+        "id": "osm-healthcare-node-7755823509",
+        "name": "Sepa Keskuse Apteek",
+        "category": "healthcare",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap healthcare context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-healthcare-way-1550569333",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.74099,
+          58.364282
+        ]
+      },
+      "properties": {
+        "id": "osm-healthcare-way-1550569333",
+        "name": "Sõbra Selveri Apteek",
+        "category": "healthcare",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap healthcare context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-healthcare-node-10743246096",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.705921,
+          58.322162
+        ]
+      },
+      "properties": {
+        "id": "osm-healthcare-node-10743246096",
+        "name": "Tõrvandi apteek",
+        "category": "healthcare",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap healthcare context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-leisure-way-30225356",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.768048,
+          58.375639
+        ]
+      },
+      "properties": {
+        "id": "osm-leisure-way-30225356",
+        "name": "Annelinna harukogu",
+        "category": "leisure",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap leisure context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-leisure-way-698093742",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.697288,
+          58.392748
+        ]
+      },
+      "properties": {
+        "id": "osm-leisure-way-698093742",
+        "name": "Dendropark",
+        "category": "leisure",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap leisure context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-leisure-node-687056916",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.717913,
+          58.342437
+        ]
+      },
+      "properties": {
+        "id": "osm-leisure-node-687056916",
+        "name": "Estonian Museum Of The Blind",
+        "category": "leisure",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap leisure context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-leisure-way-30190800",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.74425,
+          58.376077
+        ]
+      },
+      "properties": {
+        "id": "osm-leisure-way-30190800",
+        "name": "Kanali park",
+        "category": "leisure",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap leisure context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-leisure-node-14221726355",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.730383,
+          58.365322
+        ]
+      },
+      "properties": {
+        "id": "osm-leisure-node-14221726355",
+        "name": "Karlova teater",
+        "category": "leisure",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap leisure context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-leisure-way-30190750",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.703734,
+          58.36742
+        ]
+      },
+      "properties": {
+        "id": "osm-leisure-way-30190750",
+        "name": "Lembitu park",
+        "category": "leisure",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap leisure context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-leisure-way-30191502",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.698896,
+          58.371315
+        ]
+      },
+      "properties": {
+        "id": "osm-leisure-way-30191502",
+        "name": "Mathieseni park",
+        "category": "leisure",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap leisure context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-leisure-way-60280039",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.723901,
+          58.317839
+        ]
+      },
+      "properties": {
+        "id": "osm-leisure-way-60280039",
+        "name": "MUHK (Maaelu Uudishimukeskus)",
+        "category": "leisure",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap leisure context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-leisure-way-1564038396",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.771157,
+          58.369862
+        ]
+      },
+      "properties": {
+        "id": "osm-leisure-way-1564038396",
+        "name": "Mõisavahe park",
+        "category": "leisure",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap leisure context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-leisure-way-30191491",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.685986,
+          58.361717
+        ]
+      },
+      "properties": {
+        "id": "osm-leisure-way-30191491",
+        "name": "Sanatorium Park",
+        "category": "leisure",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap leisure context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-leisure-node-14345501633",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.795033,
+          58.361489
+        ]
+      },
+      "properties": {
+        "id": "osm-leisure-node-14345501633",
+        "name": "Tartu ARS Keraamika eramuuseum",
+        "category": "leisure",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap leisure context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-leisure-way-30224201",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.723459,
+          58.381659
+        ]
+      },
+      "properties": {
+        "id": "osm-leisure-way-30224201",
+        "name": "Tartu linnaraamatukogu",
+        "category": "leisure",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap leisure context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-leisure-way-733472354",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.700923,
+          58.322265
+        ]
+      },
+      "properties": {
+        "id": "osm-leisure-way-733472354",
+        "name": "Tõrvandi park",
+        "category": "leisure",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap leisure context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-leisure-way-30236275",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.71472,
+          58.373604
+        ]
+      },
+      "properties": {
+        "id": "osm-leisure-way-30236275",
+        "name": "Vanemuine theatre small building",
+        "category": "leisure",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap leisure context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-municipal-node-12880747347",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.798643,
+          58.367424
+        ]
+      },
+      "properties": {
+        "id": "osm-municipal-node-12880747347",
+        "name": "Lohkva kogukonnakeskus Varakas",
+        "category": "municipal",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap municipal context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-municipal-node-14220428056",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.716785,
+          58.356808
+        ]
+      },
+      "properties": {
+        "id": "osm-municipal-node-14220428056",
+        "name": "Zaal",
+        "category": "municipal",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap municipal context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-municipal-node-13266928402",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.712916,
+          58.375262
+        ]
+      },
+      "properties": {
+        "id": "osm-municipal-node-13266928402",
+        "name": "Tartu Perepesa",
+        "category": "municipal",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap municipal context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-municipal-way-60279404",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.724452,
+          58.315883
+        ]
+      },
+      "properties": {
+        "id": "osm-municipal-way-60279404",
+        "name": "Ülenurme Pere- ja Noortekeskus",
+        "category": "municipal",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap municipal context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-office-node-14079010656",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.72318,
+          58.389045
+        ]
+      },
+      "properties": {
+        "id": "osm-office-node-14079010656",
+        "name": "ARS Metallitöö",
+        "category": "office",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap office context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-office-node-10685100675",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.684739,
+          58.398463
+        ]
+      },
+      "properties": {
+        "id": "osm-office-node-10685100675",
+        "name": "Bentte kuller",
+        "category": "office",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap office context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-office-node-14047298242",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.719556,
+          58.416323
+        ]
+      },
+      "properties": {
+        "id": "osm-office-node-14047298242",
+        "name": "Denoram",
+        "category": "office",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap office context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-office-node-9622384386",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.670723,
+          58.382388
+        ]
+      },
+      "properties": {
+        "id": "osm-office-node-9622384386",
+        "name": "Eesti aiad",
+        "category": "office",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap office context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-office-node-2205244033",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.677395,
+          58.3585
+        ]
+      },
+      "properties": {
+        "id": "osm-office-node-2205244033",
+        "name": "Eesti Energia",
+        "category": "office",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap office context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-office-node-12153547043",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.715785,
+          58.314563
+        ]
+      },
+      "properties": {
+        "id": "osm-office-node-12153547043",
+        "name": "Kopajuht",
+        "category": "office",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap office context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-office-node-14506096834",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.779443,
+          58.37219
+        ]
+      },
+      "properties": {
+        "id": "osm-office-node-14506096834",
+        "name": "Medicum",
+        "category": "office",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap office context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-office-way-1115665478",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.715341,
+          58.340182
+        ]
+      },
+      "properties": {
+        "id": "osm-office-way-1115665478",
+        "name": "Office building — Kanarbiku 2",
+        "category": "office",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap office context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-office-way-30222792",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.719267,
+          58.383594
+        ]
+      },
+      "properties": {
+        "id": "osm-office-way-30222792",
+        "name": "Office building — Lai 30",
+        "category": "office",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap office context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-office-way-30229946",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.724647,
+          58.380766
+        ]
+      },
+      "properties": {
+        "id": "osm-office-way-30229946",
+        "name": "Office building — Raekoja plats 20",
+        "category": "office",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap office context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-office-way-30227695",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.736649,
+          58.36191
+        ]
+      },
+      "properties": {
+        "id": "osm-office-way-30227695",
+        "name": "Office building — Raua 22",
+        "category": "office",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap office context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-office-way-114928264",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.741527,
+          58.365234
+        ]
+      },
+      "properties": {
+        "id": "osm-office-way-114928264",
+        "name": "Office building — Sõbra 54/2",
+        "category": "office",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap office context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-office-way-125311522",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.717257,
+          58.331465
+        ]
+      },
+      "properties": {
+        "id": "osm-office-way-125311522",
+        "name": "Office building — Tartu mnt 66",
+        "category": "office",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap office context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-office-way-125344010",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.72987,
+          58.353281
+        ]
+      },
+      "properties": {
+        "id": "osm-office-way-125344010",
+        "name": "Office building — Tähe 127a",
+        "category": "office",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap office context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-office-node-2796411165",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.784722,
+          58.345743
+        ]
+      },
+      "properties": {
+        "id": "osm-office-node-2796411165",
+        "name": "Primoris OÜ",
+        "category": "office",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap office context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-office-way-765450962",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.647445,
+          58.358733
+        ]
+      },
+      "properties": {
+        "id": "osm-office-way-765450962",
+        "name": "Rain Transport",
+        "category": "office",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap office context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-office-node-12326816188",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.661782,
+          58.344946
+        ]
+      },
+      "properties": {
+        "id": "osm-office-node-12326816188",
+        "name": "SEBE Tartu osakond",
+        "category": "office",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap office context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-office-node-14456523836",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.694845,
+          58.378566
+        ]
+      },
+      "properties": {
+        "id": "osm-office-node-14456523836",
+        "name": "Welding Group OÜ",
+        "category": "office",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap office context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-office-node-10696435368",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.743653,
+          58.350137
+        ]
+      },
+      "properties": {
+        "id": "osm-office-node-10696435368",
+        "name": "Wihuri Agri Tartu",
+        "category": "office",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap office context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-office-way-30234249",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.712414,
+          58.376878
+        ]
+      },
+      "properties": {
+        "id": "osm-office-way-30234249",
+        "name": "ÜS Raimla",
+        "category": "office",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap office context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-production-way-30236864",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.72288,
+          58.364608
+        ]
+      },
+      "properties": {
+        "id": "osm-production-way-30236864",
+        "name": "Alevi hoiuladu",
+        "category": "production",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap production context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-production-way-213728362",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.716686,
+          58.318255
+        ]
+      },
+      "properties": {
+        "id": "osm-production-way-213728362",
+        "name": "Diivaniparadiis",
+        "category": "production",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap production context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-production-way-213816638",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.714021,
+          58.315435
+        ]
+      },
+      "properties": {
+        "id": "osm-production-way-213816638",
+        "name": "Elbe Engineering",
+        "category": "production",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap production context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-production-way-375347394",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.795427,
+          58.369004
+        ]
+      },
+      "properties": {
+        "id": "osm-production-way-375347394",
+        "name": "Laosisustus.ee",
+        "category": "production",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap production context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-production-way-30224829",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.715504,
+          58.339669
+        ]
+      },
+      "properties": {
+        "id": "osm-production-way-30224829",
+        "name": "Production or logistics facility — Kanarbiku 1",
+        "category": "production",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap production context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-production-way-30224563",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.717439,
+          58.369501
+        ]
+      },
+      "properties": {
+        "id": "osm-production-way-30224563",
+        "name": "Production or logistics facility — Kastani 48/1",
+        "category": "production",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap production context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-production-way-1149821722",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.746126,
+          58.346685
+        ]
+      },
+      "properties": {
+        "id": "osm-production-way-1149821722",
+        "name": "Production or logistics facility — Kaupmehe 4",
+        "category": "production",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap production context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-production-way-711505497",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.675279,
+          58.37321
+        ]
+      },
+      "properties": {
+        "id": "osm-production-way-711505497",
+        "name": "Production or logistics facility — Pihlapuu 1",
+        "category": "production",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap production context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-production-way-30230187",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.704646,
+          58.374317
+        ]
+      },
+      "properties": {
+        "id": "osm-production-way-30230187",
+        "name": "Production or logistics facility — Vaksali 12a",
+        "category": "production",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap production context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-production-way-1001080365",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.670349,
+          58.383257
+        ]
+      },
+      "properties": {
+        "id": "osm-production-way-1001080365",
+        "name": "Production or logistics facility — Vana-Kandi tee 1",
+        "category": "production",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap production context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-production-way-30222648",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.698179,
+          58.377571
+        ]
+      },
+      "properties": {
+        "id": "osm-production-way-30222648",
+        "name": "Production or logistics facility — Vitamiini 3",
+        "category": "production",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap production context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-production-way-404725947",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.704167,
+          58.32765
+        ]
+      },
+      "properties": {
+        "id": "osm-production-way-404725947",
+        "name": "Respo Haagised",
+        "category": "production",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap production context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-production-way-895289492",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.661403,
+          58.347055
+        ]
+      },
+      "properties": {
+        "id": "osm-production-way-895289492",
+        "name": "Saku Läte",
+        "category": "production",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap production context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-production-node-3717131473",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.754158,
+          58.380007
+        ]
+      },
+      "properties": {
+        "id": "osm-production-node-3717131473",
+        "name": "Sangar AS",
+        "category": "production",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap production context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-production-way-1270300683",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.743688,
+          58.340699
+        ]
+      },
+      "properties": {
+        "id": "osm-production-way-1270300683",
+        "name": "Tartu reoveepuhasti kompostimisväljak",
+        "category": "production",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap production context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-shopping-way-666965096",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.743711,
+          58.347814
+        ]
+      },
+      "properties": {
+        "id": "osm-shopping-way-666965096",
+        "name": "A1000 Market",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap shopping context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-shopping-way-350212789",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.720673,
+          58.357399
+        ]
+      },
+      "properties": {
+        "id": "osm-shopping-way-350212789",
+        "name": "Aardla Selver",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap shopping context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-shopping-way-130037641",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.714882,
+          58.343065
+        ]
+      },
+      "properties": {
+        "id": "osm-shopping-way-130037641",
+        "name": "Circle K",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap shopping context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-shopping-way-30228589",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.677182,
+          58.360377
+        ]
+      },
+      "properties": {
+        "id": "osm-shopping-way-30228589",
+        "name": "Circle K",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap shopping context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-shopping-way-1230152946",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.689915,
+          58.369485
+        ]
+      },
+      "properties": {
+        "id": "osm-shopping-way-1230152946",
+        "name": "Coop  Maarjamõisa Konsum",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap shopping context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-shopping-way-1206832601",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.727525,
+          58.33016
+        ]
+      },
+      "properties": {
+        "id": "osm-shopping-way-1206832601",
+        "name": "Coop Kaasiku Konsum",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap shopping context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-shopping-way-763468451",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.651079,
+          58.360647
+        ]
+      },
+      "properties": {
+        "id": "osm-shopping-way-763468451",
+        "name": "Coop Märja Konsum",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap shopping context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-shopping-way-720381734",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.710671,
+          58.323036
+        ]
+      },
+      "properties": {
+        "id": "osm-shopping-way-720381734",
+        "name": "Coop Tõrvandi Konsum",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap shopping context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-shopping-way-60227050",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.722074,
+          58.315105
+        ]
+      },
+      "properties": {
+        "id": "osm-shopping-way-60227050",
+        "name": "Coop Ülenurme Konsum",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap shopping context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-shopping-way-1125334336",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.676656,
+          58.353974
+        ]
+      },
+      "properties": {
+        "id": "osm-shopping-way-1125334336",
+        "name": "Decora",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap shopping context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-shopping-way-30228651",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.688018,
+          58.357129
+        ]
+      },
+      "properties": {
+        "id": "osm-shopping-way-30228651",
+        "name": "Hydroscand",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap shopping context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-shopping-way-678725153",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.789042,
+          58.350774
+        ]
+      },
+      "properties": {
+        "id": "osm-shopping-way-678725153",
+        "name": "Ihaste Konsum",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap shopping context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-shopping-way-666965103",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.739234,
+          58.345827
+        ]
+      },
+      "properties": {
+        "id": "osm-shopping-way-666965103",
+        "name": "Karl Bilder",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap shopping context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-shopping-way-1234676852",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.801938,
+          58.324242
+        ]
+      },
+      "properties": {
+        "id": "osm-shopping-way-1234676852",
+        "name": "Meie Haaslava pood",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap shopping context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-shopping-node-8919344524",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.719911,
+          58.356733
+        ]
+      },
+      "properties": {
+        "id": "osm-shopping-node-8919344524",
+        "name": "Onoff",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap shopping context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-shopping-way-30238978",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.739196,
+          58.36834
+        ]
+      },
+      "properties": {
+        "id": "osm-shopping-way-30238978",
+        "name": "Rimi",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap shopping context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-shopping-way-30226868",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.719376,
+          58.365261
+        ]
+      },
+      "properties": {
+        "id": "osm-shopping-way-30226868",
+        "name": "Sõbrakeskus",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap shopping context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-shopping-way-367421515",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.713082,
+          58.321776
+        ]
+      },
+      "properties": {
+        "id": "osm-shopping-way-367421515",
+        "name": "Terminal Oil",
+        "category": "shopping",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap shopping context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-sports-node-2151145453",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.753291,
+          58.378604
+        ]
+      },
+      "properties": {
+        "id": "osm-sports-node-2151145453",
+        "name": "Actiiv Sportclub",
+        "category": "sports",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap sports context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-sports-node-12029069668",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.719536,
+          58.356683
+        ]
+      },
+      "properties": {
+        "id": "osm-sports-node-12029069668",
+        "name": "Corsa Gym",
+        "category": "sports",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap sports context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-sports-way-30234404",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.798973,
+          58.367269
+        ]
+      },
+      "properties": {
+        "id": "osm-sports-way-30234404",
+        "name": "Lohkva spordihoone",
+        "category": "sports",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap sports context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-sports-node-7810323487",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.765472,
+          58.369238
+        ]
+      },
+      "properties": {
+        "id": "osm-sports-node-7810323487",
+        "name": "MyFitness",
+        "category": "sports",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap sports context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-sports-way-1221772896",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.754215,
+          58.369804
+        ]
+      },
+      "properties": {
+        "id": "osm-sports-way-1221772896",
+        "name": "NET Spordihall",
+        "category": "sports",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap sports context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-sports-node-9534130783",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.738984,
+          58.361331
+        ]
+      },
+      "properties": {
+        "id": "osm-sports-node-9534130783",
+        "name": "Ronimistehas",
+        "category": "sports",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap sports context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-sports-way-276554481",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.725932,
+          58.349392
+        ]
+      },
+      "properties": {
+        "id": "osm-sports-way-276554481",
+        "name": "Sepa Jalgpallikeskus",
+        "category": "sports",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap sports context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-sports-way-30191487",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.713615,
+          58.366571
+        ]
+      },
+      "properties": {
+        "id": "osm-sports-way-30191487",
+        "name": "Tamme staadion",
+        "category": "sports",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap sports context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-sports-way-30248806",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.713492,
+          58.38021
+        ]
+      },
+      "properties": {
+        "id": "osm-sports-way-30248806",
+        "name": "Toome tenniseväljak",
+        "category": "sports",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap sports context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-sports-way-82443102",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.703314,
+          58.321791
+        ]
+      },
+      "properties": {
+        "id": "osm-sports-way-82443102",
+        "name": "Tõrvandi spordihall",
+        "category": "sports",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap sports context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-sports-way-30230588",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.69878,
+          58.377075
+        ]
+      },
+      "properties": {
+        "id": "osm-sports-way-30230588",
+        "name": "Veeriku Spordikeskus",
+        "category": "sports",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap sports context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-sports-way-64774064",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.723,
+          58.323207
+        ]
+      },
+      "properties": {
+        "id": "osm-sports-way-64774064",
+        "name": "Ülenurme Gümnaasiumi staadion",
+        "category": "sports",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap sports context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-transport-node-8761131044",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.714509,
+          58.357686
+        ]
+      },
+      "properties": {
+        "id": "osm-transport-node-8761131044",
+        "name": "Aardla",
+        "category": "transport",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap transport context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-transport-node-10693621367",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.715181,
+          58.357143
+        ]
+      },
+      "properties": {
+        "id": "osm-transport-node-10693621367",
+        "name": "Kirsi",
+        "category": "transport",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap transport context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osm-transport-node-8761131036",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.706459,
+          58.373701
+        ]
+      },
+      "properties": {
+        "id": "osm-transport-node-8761131036",
+        "name": "Tartu",
+        "category": "transport",
+        "actual_public_poi": true,
+        "note": "Public OpenStreetMap transport context point; high-level location only",
+        "source": "OpenStreetMap curated snapshot"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "home-1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.72308,
+          58.40163
+        ]
+      },
+      "properties": {
+        "id": "home-1",
+        "name": "Synthetic home near the middle of Vahi Street",
+        "category": "residential",
+        "actual_public_poi": false,
+        "note": "Approximate synthetic home area; not a real household",
+        "source": "Synthetic private activity place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "home-2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7428,
+          58.3717
+        ]
+      },
+      "properties": {
+        "id": "home-2",
+        "name": "Private residence zone B",
+        "category": "residential",
+        "actual_public_poi": false,
+        "note": "Approximate synthetic home area",
+        "source": "Synthetic private activity place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "home-3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7046,
+          58.3788
+        ]
+      },
+      "properties": {
+        "id": "home-3",
+        "name": "Private residence zone C",
+        "category": "residential",
+        "actual_public_poi": false,
+        "note": "Approximate synthetic home area",
+        "source": "Synthetic private activity place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "home-4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7328,
+          58.3924
+        ]
+      },
+      "properties": {
+        "id": "home-4",
+        "name": "Private residence zone D",
+        "category": "residential",
+        "actual_public_poi": false,
+        "note": "Approximate synthetic home area",
+        "source": "Synthetic private activity place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "home-5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7127,
+          58.3834
+        ]
+      },
+      "properties": {
+        "id": "home-5",
+        "name": "Private residence zone E",
+        "category": "residential",
+        "actual_public_poi": false,
+        "note": "Approximate synthetic home area",
+        "source": "Synthetic private activity place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "home-6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7216,
+          58.3685
+        ]
+      },
+      "properties": {
+        "id": "home-6",
+        "name": "Private residence zone F",
+        "category": "residential",
+        "actual_public_poi": false,
+        "note": "Approximate synthetic home area",
+        "source": "Synthetic private activity place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "home-7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7153,
+          58.3864
+        ]
+      },
+      "properties": {
+        "id": "home-7",
+        "name": "Private residence zone G",
+        "category": "residential",
+        "actual_public_poi": false,
+        "note": "Approximate synthetic home area",
+        "source": "Synthetic private activity place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "home-8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.762,
+          58.3748
+        ]
+      },
+      "properties": {
+        "id": "home-8",
+        "name": "Private residence zone H",
+        "category": "residential",
+        "actual_public_poi": false,
+        "note": "Approximate synthetic home area",
+        "source": "Synthetic private activity place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "home-9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7336,
+          58.3626
+        ]
+      },
+      "properties": {
+        "id": "home-9",
+        "name": "Private residence zone I",
+        "category": "residential",
+        "actual_public_poi": false,
+        "note": "Approximate synthetic home area",
+        "source": "Synthetic private activity place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "home-10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.723,
+          58.3219
+        ]
+      },
+      "properties": {
+        "id": "home-10",
+        "name": "Private residence near Ülenurme",
+        "category": "residential",
+        "actual_public_poi": false,
+        "note": "Approximate synthetic commuter origin",
+        "source": "Synthetic private activity place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "office-north",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7248,
+          58.3895
+        ]
+      },
+      "properties": {
+        "id": "office-north",
+        "name": "Synthetic office cluster North",
+        "category": "workplace",
+        "actual_public_poi": false,
+        "note": "",
+        "source": "Synthetic private activity place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "office-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.724,
+          58.3791
+        ]
+      },
+      "properties": {
+        "id": "office-centre",
+        "name": "Synthetic city-centre office",
+        "category": "workplace",
+        "actual_public_poi": false,
+        "note": "",
+        "source": "Synthetic private activity place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-work",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.73,
+          58.3771
+        ]
+      },
+      "properties": {
+        "id": "service-work",
+        "name": "Synthetic customer-service workplace",
+        "category": "workplace",
+        "actual_public_poi": false,
+        "note": "",
+        "source": "Synthetic private activity place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cowork",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7192,
+          58.3728
+        ]
+      },
+      "properties": {
+        "id": "cowork",
+        "name": "Synthetic co-working office",
+        "category": "workplace",
+        "actual_public_poi": false,
+        "note": "",
+        "source": "Synthetic private activity place"
+      }
+    }
+  ]
+}

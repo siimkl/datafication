@@ -1,0 +1,11 @@
+{
+  "seed": 20250901,
+  "generated_at": "2025-08-25T12:00:00.000Z",
+  "simulation_start": "2025-08-31T21:00:00.000Z",
+  "simulation_end": "2025-09-07T21:00:00.000Z",
+  "agent_count": 10,
+  "observation_count": 22245,
+  "visit_count": 208,
+  "poi_count": 197,
+  "checksum": "4c55697c52e8bd4e442a87b7f14d5a5b9086bdf3871352e5f1393cdfccf5d57d"
+}

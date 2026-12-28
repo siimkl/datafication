@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ad-segments",
+    "title": "Behavioural interest segments",
+    "type": "Advertising",
+    "description": "Context-derived audience labels based on repeated place categories.",
+    "risk": "A tentative inference can become a durable targeting label.",
+    "inputs": [
+      "Recurring places",
+      "Visit categories",
+      "Time patterns"
+    ]
+  },
+  {
+    "id": "retail-footfall",
+    "title": "Retail footfall patterns",
+    "type": "Retail analytics",
+    "description": "Aggregated visits, dwell time and return frequency around retail areas.",
+    "risk": "Presence is easily mistaken for a purchase or preference.",
+    "inputs": [
+      "Shopping-area visits",
+      "Dwell duration",
+      "Return rate"
+    ]
+  },
+  {
+    "id": "mobility",
+    "title": "Urban mobility insight",
+    "type": "Planning",
+    "description": "Time-of-day corridors and inferred transport routines.",
+    "risk": "Ten observed devices cannot represent the city population.",
+    "inputs": [
+      "Trajectories",
+      "Transfer stops",
+      "Day type"
+    ]
+  },
+  {
+    "id": "location-intel",
+    "title": "Business location intelligence",
+    "type": "Commercial planning",
+    "description": "Potential catchments and co-visit relationships around places.",
+    "risk": "Context linkage can expose routines unrelated to the buyer’s purpose.",
+    "inputs": [
+      "POI linkage",
+      "Co-visits",
+      "Home-area approximation"
+    ]
+  },
+  {
+    "id": "consumer-profile",
+    "title": "Consumer interest profile",
+    "type": "Profiling",
+    "description": "Inferred leisure, shopping and lifestyle interests for each device.",
+    "risk": "Alternative explanations are often discarded downstream.",
+    "inputs": [
+      "Profile claims",
+      "Confidence labels",
+      "Place semantics"
+    ]
+  },
+  {
+    "id": "risk-profile",
+    "title": "Potentially discriminatory risk proxy",
+    "type": "Restricted / caution",
+    "description": "A deliberately problematic product showing how mobility can become a proxy for personal traits.",
+    "risk": "May create unfair treatment without proving any underlying fact.",
+    "inputs": [
+      "Routine regularity",
+      "Healthcare proximity",
+      "Neighbourhood context"
+    ]
+  }
+]
